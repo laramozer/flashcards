@@ -1,0 +1,282 @@
+[
+  {
+    "id": "1",
+    "question": "What does HTML stand for?",
+    "answer": "HyperText Markup Language — the standard language for creating web pages.",
+    "category": "Web Development",
+    "mastery": 3
+  },
+  {
+    "id": "2",
+    "question": "What is the purpose of the <head> element in HTML?",
+    "answer": "The <head> element contains metadata about the document, such as the title, links to stylesheets, and scripts.",
+    "category": "Web Development",
+    "mastery": 5
+  },
+  {
+    "id": "3",
+    "question": "What is the difference between GET and POST HTTP methods?",
+    "answer": "GET retrieves data from the server and appends parameters to the URL. POST sends data in the request body and is used to submit data to the server.",
+    "category": "Web Development",
+    "mastery": 4
+  },
+  {
+    "id": "4",
+    "question": "What is a REST API?",
+    "answer": "A REST (Representational State Transfer) API is an architectural style for designing networked applications using stateless HTTP requests.",
+    "category": "Web Development",
+    "mastery": 2
+  },
+  {
+    "id": "5",
+    "question": "What is the difference between cookies and localStorage?",
+    "answer": "Cookies are sent with every HTTP request and have an expiry date. localStorage is client-side only, has no expiry, and stores more data (up to 5–10MB).",
+    "category": "Web Development",
+    "mastery": 1
+  },
+  {
+    "id": "6",
+    "question": "What is CORS?",
+    "answer": "Cross-Origin Resource Sharing — a browser security feature that restricts HTTP requests made from one origin to another.",
+    "category": "Web Development",
+    "mastery": 0
+  },
+  {
+    "id": "7",
+    "question": "What is the difference between == and === in JavaScript?",
+    "answer": "== performs type coercion before comparison. === checks both value and type without coercion (strict equality).",
+    "category": "JavaScript",
+    "mastery": 5
+  },
+  {
+    "id": "8",
+    "question": "What is a closure in JavaScript?",
+    "answer": "A closure is a function that retains access to its lexical scope even when executed outside that scope.",
+    "category": "JavaScript",
+    "mastery": 2
+  },
+  {
+    "id": "9",
+    "question": "What is the event loop in JavaScript?",
+    "answer": "The event loop is a mechanism that allows JavaScript to perform non-blocking operations by offloading tasks to the browser/Node.js APIs and processing callbacks from the queue.",
+    "category": "JavaScript",
+    "mastery": 1
+  },
+  {
+    "id": "10",
+    "question": "What is the difference between var, let, and const?",
+    "answer": "var is function-scoped and hoisted. let is block-scoped and can be reassigned. const is block-scoped and cannot be reassigned.",
+    "category": "JavaScript",
+    "mastery": 5
+  },
+  {
+    "id": "11",
+    "question": "What is a Promise in JavaScript?",
+    "answer": "A Promise is an object representing the eventual completion or failure of an asynchronous operation, with states: pending, fulfilled, and rejected.",
+    "category": "JavaScript",
+    "mastery": 3
+  },
+  {
+    "id": "12",
+    "question": "What is async/await in JavaScript?",
+    "answer": "async/await is syntactic sugar over Promises, allowing asynchronous code to be written in a synchronous style using the async keyword and await expressions.",
+    "category": "JavaScript",
+    "mastery": 4
+  },
+  {
+    "id": "13",
+    "question": "What is prototypal inheritance in JavaScript?",
+    "answer": "JavaScript objects can inherit properties and methods from other objects through a prototype chain, rather than through class-based inheritance.",
+    "category": "JavaScript",
+    "mastery": 0
+  },
+  {
+    "id": "14",
+    "question": "What is the difference between null and undefined?",
+    "answer": "undefined means a variable has been declared but not assigned a value. null is an intentional assignment representing the absence of a value.",
+    "category": "JavaScript",
+    "mastery": 5
+  },
+  {
+    "id": "15",
+    "question": "What is debouncing in JavaScript?",
+    "answer": "Debouncing delays the execution of a function until after a specified time has elapsed since the last invocation, useful for performance optimization.",
+    "category": "JavaScript",
+    "mastery": 1
+  },
+  {
+    "id": "16",
+    "question": "What is the CSS Box Model?",
+    "answer": "The CSS Box Model describes the rectangular boxes generated for elements. It consists of: content, padding, border, and margin.",
+    "category": "CSS",
+    "mastery": 5
+  },
+  {
+    "id": "17",
+    "question": "What is the difference between display: flex and display: grid?",
+    "answer": "Flexbox is one-dimensional (row or column). CSS Grid is two-dimensional (rows and columns simultaneously).",
+    "category": "CSS",
+    "mastery": 4
+  },
+  {
+    "id": "18",
+    "question": "What is specificity in CSS?",
+    "answer": "Specificity determines which CSS rule is applied when multiple rules target the same element. Inline styles > IDs > Classes > Elements.",
+    "category": "CSS",
+    "mastery": 3
+  },
+  {
+    "id": "19",
+    "question": "What is a CSS pseudo-class?",
+    "answer": "A pseudo-class is a keyword added to a selector that specifies a special state, like :hover, :focus, :first-child, :nth-child.",
+    "category": "CSS",
+    "mastery": 2
+  },
+  {
+    "id": "20",
+    "question": "What is the difference between position: absolute and position: relative?",
+    "answer": "relative positions an element relative to its normal position. absolute positions it relative to its nearest positioned ancestor.",
+    "category": "CSS",
+    "mastery": 5
+  },
+  {
+    "id": "21",
+    "question": "What is a CSS media query?",
+    "answer": "A media query applies CSS rules based on device characteristics like screen width, height, or orientation, enabling responsive design.",
+    "category": "CSS",
+    "mastery": 4
+  },
+  {
+    "id": "22",
+    "question": "What is z-index in CSS?",
+    "answer": "z-index controls the stacking order of positioned elements. Higher values appear in front of lower values.",
+    "category": "CSS",
+    "mastery": 1
+  },
+  {
+    "id": "23",
+    "question": "What is the difference between em and rem units in CSS?",
+    "answer": "em is relative to the font-size of the parent element. rem (root em) is relative to the font-size of the root element (<html>).",
+    "category": "CSS",
+    "mastery": 0
+  },
+  {
+    "id": "24",
+    "question": "What is React?",
+    "answer": "React is a JavaScript library for building user interfaces, based on components that manage their own state and compose complex UIs.",
+    "category": "React",
+    "mastery": 5
+  },
+  {
+    "id": "25",
+    "question": "What is the Virtual DOM?",
+    "answer": "The Virtual DOM is a lightweight in-memory representation of the real DOM. React uses it to compute minimal updates before applying them to the actual DOM.",
+    "category": "React",
+    "mastery": 3
+  },
+  {
+    "id": "26",
+    "question": "What are React Hooks?",
+    "answer": "Hooks are functions that let you use state and lifecycle features in functional components. Common hooks: useState, useEffect, useContext, useMemo, useCallback.",
+    "category": "React",
+    "mastery": 4
+  },
+  {
+    "id": "27",
+    "question": "What is the difference between props and state in React?",
+    "answer": "Props are read-only inputs passed from parent to child. State is mutable data managed within a component that triggers re-renders when updated.",
+    "category": "React",
+    "mastery": 5
+  },
+  {
+    "id": "28",
+    "question": "What is useEffect used for in React?",
+    "answer": "useEffect runs side effects in functional components, such as fetching data, subscriptions, or manually changing the DOM, after render.",
+    "category": "React",
+    "mastery": 2
+  },
+  {
+    "id": "29",
+    "question": "What is React Context?",
+    "answer": "React Context provides a way to share state across the component tree without passing props at every level, avoiding prop drilling.",
+    "category": "React",
+    "mastery": 1
+  },
+  {
+    "id": "30",
+    "question": "What is the key prop in React lists?",
+    "answer": "The key prop is a unique identifier that helps React identify which items have changed, added, or removed in a list to optimize re-rendering.",
+    "category": "React",
+    "mastery": 5
+  },
+  {
+    "id": "31",
+    "question": "What is Big O notation?",
+    "answer": "Big O notation describes the upper bound of an algorithm's time or space complexity as input size grows, e.g., O(1), O(n), O(n²), O(log n).",
+    "category": "Computer Science",
+    "mastery": 2
+  },
+  {
+    "id": "32",
+    "question": "What is the difference between a stack and a queue?",
+    "answer": "A stack follows LIFO (Last In, First Out). A queue follows FIFO (First In, First Out).",
+    "category": "Computer Science",
+    "mastery": 4
+  },
+  {
+    "id": "33",
+    "question": "What is recursion?",
+    "answer": "Recursion is a technique where a function calls itself to solve a smaller instance of the same problem, with a base case to stop the recursion.",
+    "category": "Computer Science",
+    "mastery": 3
+  },
+  {
+    "id": "34",
+    "question": "What is a binary search tree?",
+    "answer": "A BST is a tree where each node's left subtree contains only values less than the node, and the right subtree contains only values greater.",
+    "category": "Computer Science",
+    "mastery": 1
+  },
+  {
+    "id": "35",
+    "question": "What is memoization?",
+    "answer": "Memoization is an optimization technique that caches the results of expensive function calls so the same computation isn't repeated for the same inputs.",
+    "category": "Computer Science",
+    "mastery": 0
+  },
+  {
+    "id": "36",
+    "question": "What is TypeScript?",
+    "answer": "TypeScript is a statically typed superset of JavaScript that compiles to plain JavaScript, adding optional type annotations and interfaces.",
+    "category": "TypeScript",
+    "mastery": 3
+  },
+  {
+    "id": "37",
+    "question": "What is the difference between type and interface in TypeScript?",
+    "answer": "Both define object shapes. interface supports declaration merging and extends. type can represent unions, tuples, and primitives in addition to object shapes.",
+    "category": "TypeScript",
+    "mastery": 1
+  },
+  {
+    "id": "38",
+    "question": "What are TypeScript generics?",
+    "answer": "Generics allow writing reusable, type-safe functions and classes that work with any type, using a type parameter like <T>.",
+    "category": "TypeScript",
+    "mastery": 0
+  },
+  {
+    "id": "39",
+    "question": "What is Git?",
+    "answer": "Git is a distributed version control system that tracks changes in source code during software development, allowing collaboration and history management.",
+    "category": "Tools & Version Control",
+    "mastery": 5
+  },
+  {
+    "id": "40",
+    "question": "What is the difference between git merge and git rebase?",
+    "answer": "git merge combines branches by creating a merge commit. git rebase moves or replays commits from one branch onto another, creating a linear history.",
+    "category": "Tools & Version Control",
+    "mastery": 2
+  }
+]
